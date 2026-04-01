@@ -156,7 +156,7 @@ async function send() {
     finalMsg = msg; // normal question
   }
 
-  const res = await fetch("http://localhost:3000/chat", {
+  const res = await fetch("https://multi-ai-chatbot-36kf.onrender.com/chat", {
     method: "POST",
     headers: {"Content-Type": "application/json"},
     body: JSON.stringify({ message: finalMsg })
